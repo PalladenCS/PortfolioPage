@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio of Palladen Lee, a Computer Science student and aspiring software engineer.">
+    <meta name="description" content="Portfolio of Palladen Lee, a software engineer and Sacramento State Computer Science student with experience in embedded Python, full-stack web development, and data processing.">
     <title>Palladen Lee | Portfolio</title>
     <link rel="icon" type="image/x-icon" href="images/favicon.ico">
     <link rel="stylesheet" href="style.css">
@@ -13,6 +13,7 @@
     <header>
         <h1>Palladen Lee</h1>
         <p class="tagline">Computer Science Student · Sacramento State</p>
+        <p class="location">Sacramento, CA</p>
         <nav class="sub-header" aria-label="Professional links">
             <a href="mailto:palladenlee@gmail.com">Email</a>
             <a href="https://www.linkedin.com/in/palladen-lee/" target="_blank" rel="noreferrer">LinkedIn</a>
@@ -38,19 +39,18 @@
 
             <section aria-labelledby="education-heading">
                 <h2 id="education-heading">Education</h2>
-                <p><strong>California State University, Sacramento</strong> · B.S. in Computer Science<br>Expected December 2026</p>
-                <p class="muted">Coursework: Data Structures &amp; Algorithms, Operating Systems, Database Management, Software Engineering, Machine Learning, Networking,
-                    and GPU Programming.</p>
+                <p class="education-degree"><strong>California State University, Sacramento</strong> · B.S. in Computer Science<br>Expected December 2026</p>
+                <p class="muted education-coursework">Relevant coursework: Data Structures and Algorithms, Operating Systems, Software Engineering, Networking, GPU Programming.</p>
                 <p><strong>American River College</strong> · A.A. in Social Science<br>Graduated Spring 2024</p>
             </section>
 
             <section aria-labelledby="skills-heading">
                 <h2 id="skills-heading">Technical Skills</h2>
                 <ul>
-                    <li><strong>Languages:</strong> Python, Java, C++, C, SQL, HTML/CSS</li>
-                    <li><strong>Frameworks &amp; libraries:</strong> React, KivyMD, Pandas, OpenGL, CUDA</li>
-                    <li><strong>Data &amp; platforms:</strong> SQLite, Supabase, Excel, Google Colab, Raspberry Pi</li>
-                    <li><strong>Tools &amp; practices:</strong> Git, Docker, Jira, software testing, Agile sprints</li>
+                    <li><strong>Languages:</strong> Python, Java, C, C++, C#, JavaScript, SQL, HTML/CSS</li>
+                    <li><strong>Frameworks &amp; libraries:</strong> React, Node.js, Express, KivyMD, Pandas, OpenGL, CUDA</li>
+                    <li><strong>Databases &amp; tools:</strong> Microsoft SQL Server, PostgreSQL, SQLite, Supabase, Git, Docker, Jira, Raspberry Pi</li>
+                    <li><strong>Practices:</strong> REST APIs, automated testing, Agile sprints</li>
                 </ul>
             </section>
 
@@ -58,30 +58,48 @@
                 <h2 id="experience-heading">Experience</h2>
                 <article class="entry">
                     <div class="entry-heading">
-                        <h3>Student Assistant · California State Water Resources Control Board</h3>
+                        <h3>Software Engineer · SafePlate Technologies Inc.</h3>
                         <span>2026–Present</span>
                     </div>
+                    <p class="muted">Hybrid</p>
                     <ul>
-                        <li>Clean and standardize drinking-water data in Excel to support WaterTAP, a new enterprise system for information access, reporting, and workflows.</li>
-                        <li>Build data dictionaries that define project fields and prepare existing data for migration.</li>
-                        <li>Coordinate priorities and project direction with teammates to keep work moving independently.</li>
+                        <li>Develop embedded Python application software using KivyMD and SQLite for Arceo, a Raspberry Pi-based quantitative allergen detection device.</li>
+                        <li>Implement graphical interfaces and workflows for hardware-generated test data, test operation, and results review.</li>
+                        <li>Coordinate with hardware and software contributors to align GUI workflows with device behavior and user requirements.</li>
                     </ul>
                 </article>
                 <article class="entry">
                     <div class="entry-heading">
-                        <h3>Software Engineer · SafePlate Technologies</h3>
+                        <h3>Student Assistant, Division of Drinking Water · California State Water Resources Control Board</h3>
                         <span>2026–Present</span>
                     </div>
+                    <p class="muted">Sacramento, CA</p>
                     <ul>
-                        <li>Develop Arceo’s Python GUI with KivyMD and SQLite for a Raspberry Pi device that detects gluten and other food allergens.</li>
-                        <li>Build clear screens and workflows for operating tests, reviewing hardware-generated data, and understanding results.</li>
-                        <li>Coordinate with hardware and software contributors to align GUI workflows with device behavior and user requirements.</li>
+                        <li>Query Microsoft SQL Server databases and clean drinking-water data to support WaterTAP enterprise modernization.</li>
+                        <li>Develop Python scripts using Pandas to perform SQL-like queries across Excel worksheets and automate spreadsheet processing.</li>
+                        <li>Build data dictionaries and coordinate data preparation priorities within a self-directed team.</li>
                     </ul>
                 </article>
             </section>
 
             <section class="highlight" aria-labelledby="projects-heading">
                 <h2 id="projects-heading">Featured Projects</h2>
+                <article class="project">
+                    <h3>Allergen Testing &amp; Device Monitoring Platform — Senior Capstone <span>JavaScript · React · Node.js · Express · PostgreSQL · Docker</span></h3>
+                    <ul>
+                        <li>Developed a full-stack food safety platform for allergen test analysis, device fleet management, and equipment health monitoring.</li>
+                        <li>Built analytics dashboards with metric filtering, trend visualization, CSV imports, and downloadable reports.</li>
+                        <li>Implemented REST APIs with role-based access control (RBAC), company-level data isolation, and multifactor authentication (MFA).</li>
+                        <li>Implemented automated frontend, API, and end-to-end tests to validate application functionality.</li>
+                    </ul>
+                </article>
+                <article class="project">
+                    <h3>Multifunctional 2D Graphics Engine <span>Java · Modern OpenGL</span></h3>
+                    <ul>
+                        <li>Built a modular 2D rendering engine using vertex buffer objects (VBOs) and vertex array objects (VAOs) to manage geometry.</li>
+                        <li>Applied object-oriented design to separate rendering responsibilities and support maintainable feature development.</li>
+                    </ul>
+                </article>
                 <article class="project room-finder">
                     <h3>Room Finder <span>Python · Pandas · Data Cleaning</span></h3>
                     <ul>
@@ -100,21 +118,14 @@
                         <li>Collaborated on cleaning data, exploring features, evaluating models, and interpreting environmental factors connected to thyroid cancer outcomes.</li>
                     </ul>
                 </article>
-                <article class="project">
-                    <h3>Multifunctional 2D Graphics Engine <span>Java · Modern OpenGL</span></h3>
-                    <ul>
-                        <li>Built a modular 2D rendering engine using Modern OpenGL, Vertex Buffer Objects, and Vertex Array Objects to manage geometry efficiently.</li>
-                        <li>Applied object-oriented design and a Driver class to separate rendering responsibilities and support iterative development.</li>
-                    </ul>
-                </article>
             </section>
 
             <section aria-labelledby="recognition-heading">
                 <h2 id="recognition-heading">Leadership &amp; Recognition</h2>
                 <ul>
-                    <li>Dean’s Honor List, Fall 2025 and Spring 2026</li>
-                    <li>Data Science Club Treasurer, Spring 2025; coordinated purchasing for DataFest 2025 materials</li>
-                    <li>Best Visualization, DataFest 2025; member of a collaborative competition team</li>
+                    <li>Best Visualization — DataFest 2025</li>
+                    <li>Treasurer — Data Science Club, Spring 2025</li>
+                    <li>Dean’s Honor List — Fall 2025, Spring 2026</li>
                 </ul>
             </section>
         </div>
